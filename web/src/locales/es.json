@@ -1,0 +1,173 @@
+{
+  "appName": "CarManager",
+  "appSubtitle": "PRO",
+  "tagline": "Gestiona tu flota de vehículos",
+  "navigation": {
+    "myCars": "Mis Coches",
+    "statistics": "Estadísticas",
+    "help": "Ayuda",
+    "home": "Inicio"
+  },
+  "breadcrumb": {
+    "home": "Inicio",
+    "vehicles": "Mis Vehículos",
+    "help": "Ayuda"
+  },
+  "cars": {
+    "title": "Mis Vehículos",
+    "addCar": "Añadir Coche",
+    "noCars": "No se encontraron coches",
+    "noCarsMessage": "Comienza añadiendo tu primer coche a tu colección.",
+    "searchPlaceholder": "Buscar un coche...",
+    "filterByColor": "Filtrar por color",
+    "allColors": "Todos los colores",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "deleteConfirm": "¿Estás seguro de que quieres eliminar este coche?",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "name": "Nombre",
+    "color": "Color",
+    "image": "Imagen",
+    "save": "Guardar",
+    "close": "Cerrar",
+    "uploading": "Subiendo...",
+    "uploadImage": "Subir Imagen",
+    "dragDropImage": "Arrastra y suelta una imagen aquí, o haz clic para seleccionar",
+    "supportedFormats": "Formatos soportados: JPG, PNG, GIF (máx 5MB)",
+    "noImage": "Sin imagen",
+    "loading": "Cargando...",
+    "error": "Error al cargar los coches",
+    "editCar": "Editar Coche",
+    "addNewCar": "Añadir Nuevo Coche"
+  },
+  "colors": {
+    "red": "Rojo",
+    "blue": "Azul",
+    "green": "Verde",
+    "black": "Negro",
+    "white": "Blanco",
+    "silver": "Plata",
+    "gray": "Gris",
+    "yellow": "Amarillo",
+    "orange": "Naranja",
+    "purple": "Morado",
+    "brown": "Marrón",
+    "pink": "Rosa"
+  },
+  "help": {
+    "title": "Centro de Ayuda - CarManager Pro",
+    "subtitle": "Encuentra respuestas a tus preguntas rápidamente",
+    "sections": {
+      "gettingStarted": "Comenzando",
+      "addCar": "Añadir un Coche",
+      "manageCars": "Gestionar tus Coches",
+      "uploadImages": "Subir Imágenes",
+      "searchFilter": "Búsqueda y Filtros",
+      "troubleshooting": "Resolución de Problemas"
+    },
+    "gettingStarted": {
+      "title": "Comenzando con CarManager Pro",
+      "description": "Sigue estos pasos simples para configurar tu garaje virtual.",
+      "step1": {
+        "title": "Paso 1: Añade tu primer coche",
+        "description": "Haz clic en el botón \"Añadir Coche\" para comenzar."
+      },
+      "step2": {
+        "title": "Paso 2: Completa la información",
+        "description": "Ingresa el nombre, color y añade una foto de tu vehículo."
+      },
+      "step3": {
+        "title": "Paso 3: Gestiona tu colección",
+        "description": "Usa las herramientas de búsqueda y filtrado para organizar tus vehículos."
+      }
+    },
+    "addCar": {
+      "title": "Cómo añadir un nuevo coche",
+      "instructions": [
+        "Haz clic en el botón azul \"Añadir Coche\" en la parte superior de la página",
+        "Completa el nombre del coche (obligatorio)",
+        "Selecciona un color de la lista desplegable",
+        "Añade una imagen arrastrando y soltando o haciendo clic en el área de subida",
+        "Haz clic en \"Guardar\" para añadir el coche a tu colección"
+      ]
+    },
+    "manageCars": {
+      "title": "Gestionar tus coches existentes",
+      "view": {
+        "title": "Ver tus coches",
+        "description": "Todos tus coches se muestran en una cuadrícula con sus imágenes, nombres y colores."
+      },
+      "edit": {
+        "title": "Editar un coche",
+        "description": "Haz clic en el icono de editar (lápiz) para modificar la información de un coche."
+      },
+      "delete": {
+        "title": "Eliminar un coche",
+        "description": "Haz clic en el icono de eliminar (papelera) y confirma para eliminar permanentemente un coche."
+      }
+    },
+    "uploadImages": {
+      "title": "Subir imágenes de coches",
+      "formats": {
+        "title": "Formatos soportados",
+        "description": "JPG, PNG, GIF - Tamaño máximo: 5MB"
+      },
+      "methods": {
+        "title": "Métodos de subida",
+        "dragDrop": "Arrastrar y Soltar: Arrastra una imagen directamente al área de subida",
+        "click": "Hacer Clic: Haz clic en el área para abrir el explorador de archivos"
+      },
+      "tips": {
+        "title": "Consejos para mejores imágenes",
+        "description": "Usa imágenes de alta calidad con buena iluminación para mejor renderizado."
+      }
+    },
+    "searchFilter": {
+      "title": "Búsqueda y filtros",
+      "search": {
+        "title": "Barra de búsqueda",
+        "description": "Escribe cualquier término para buscar entre tus coches por nombre."
+      },
+      "filter": {
+        "title": "Filtrar por color",
+        "description": "Usa el menú desplegable para mostrar solo coches de un color específico."
+      },
+      "combine": {
+        "title": "Combinar búsqueda y filtros",
+        "description": "Puedes usar búsqueda y filtros juntos para refinar tus resultados."
+      }
+    },
+    "troubleshooting": {
+      "title": "Resolución de problemas",
+      "imageUpload": {
+        "title": "Problemas de subida de imágenes",
+        "solutions": [
+          "Verifica que tu archivo sea menor a 5MB",
+          "Asegúrate de usar un formato soportado (JPG, PNG, GIF)",
+          "Verifica tu conexión a internet",
+          "Recarga la página e inténtalo de nuevo"
+        ]
+      },
+      "loading": {
+        "title": "La página no carga",
+        "solutions": [
+          "Verifica tu conexión a internet",
+          "Recarga la página (Ctrl+R o Cmd+R)",
+          "Limpia el caché de tu navegador",
+          "Prueba con otro navegador"
+        ]
+      },
+      "general": {
+        "title": "Otros problemas",
+        "description": "Si encuentras otros problemas, intenta recargar la página o reiniciar tu navegador."
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© 2025 CarManager Pro. Todos los derechos reservados."
+  },
+  "languageSelector": {
+    "selectLanguage": "Seleccionar Idioma"
+  }
+}

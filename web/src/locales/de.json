@@ -1,0 +1,173 @@
+{
+  "appName": "CarManager",
+  "appSubtitle": "PRO",
+  "tagline": "Verwalten Sie Ihre Fahrzeugflotte",
+  "navigation": {
+    "myCars": "Meine Autos",
+    "statistics": "Statistiken",
+    "help": "Hilfe",
+    "home": "Startseite"
+  },
+  "breadcrumb": {
+    "home": "Startseite",
+    "vehicles": "Meine Fahrzeuge",
+    "help": "Hilfe"
+  },
+  "cars": {
+    "title": "Meine Fahrzeuge",
+    "addCar": "Auto hinzufügen",
+    "noCars": "Keine Autos gefunden",
+    "noCarsMessage": "Beginnen Sie, indem Sie Ihr erstes Auto zu Ihrer Sammlung hinzufügen.",
+    "searchPlaceholder": "Auto suchen...",
+    "filterByColor": "Nach Farbe filtern",
+    "allColors": "Alle Farben",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "deleteConfirm": "Sind Sie sicher, dass Sie dieses Auto löschen möchten?",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "name": "Name",
+    "color": "Farbe",
+    "image": "Bild",
+    "save": "Speichern",
+    "close": "Schließen",
+    "uploading": "Hochladen...",
+    "uploadImage": "Bild hochladen",
+    "dragDropImage": "Ziehen Sie ein Bild hierher oder klicken Sie zum Auswählen",
+    "supportedFormats": "Unterstützte Formate: JPG, PNG, GIF (max 5MB)",
+    "noImage": "Kein Bild",
+    "loading": "Laden...",
+    "error": "Fehler beim Laden der Autos",
+    "editCar": "Auto bearbeiten",
+    "addNewCar": "Neues Auto hinzufügen"
+  },
+  "colors": {
+    "red": "Rot",
+    "blue": "Blau",
+    "green": "Grün",
+    "black": "Schwarz",
+    "white": "Weiß",
+    "silver": "Silber",
+    "gray": "Grau",
+    "yellow": "Gelb",
+    "orange": "Orange",
+    "purple": "Lila",
+    "brown": "Braun",
+    "pink": "Rosa"
+  },
+  "help": {
+    "title": "Hilfezentrum - CarManager Pro",
+    "subtitle": "Finden Sie schnell Antworten auf Ihre Fragen",
+    "sections": {
+      "gettingStarted": "Erste Schritte",
+      "addCar": "Auto hinzufügen",
+      "manageCars": "Autos verwalten",
+      "uploadImages": "Bilder hochladen",
+      "searchFilter": "Suche und Filter",
+      "troubleshooting": "Fehlerbehebung"
+    },
+    "gettingStarted": {
+      "title": "Erste Schritte mit CarManager Pro",
+      "description": "Folgen Sie diesen einfachen Schritten, um Ihre virtuelle Garage einzurichten.",
+      "step1": {
+        "title": "Schritt 1: Ihr erstes Auto hinzufügen",
+        "description": "Klicken Sie auf die Schaltfläche \"Auto hinzufügen\", um zu beginnen."
+      },
+      "step2": {
+        "title": "Schritt 2: Informationen ausfüllen",
+        "description": "Geben Sie Name, Farbe ein und fügen Sie ein Foto Ihres Fahrzeugs hinzu."
+      },
+      "step3": {
+        "title": "Schritt 3: Sammlung verwalten",
+        "description": "Verwenden Sie Such- und Filterwerkzeuge, um Ihre Fahrzeuge zu organisieren."
+      }
+    },
+    "addCar": {
+      "title": "Wie man ein neues Auto hinzufügt",
+      "instructions": [
+        "Klicken Sie auf die blaue Schaltfläche \"Auto hinzufügen\" oben auf der Seite",
+        "Füllen Sie den Autonamen aus (erforderlich)",
+        "Wählen Sie eine Farbe aus der Dropdown-Liste",
+        "Fügen Sie ein Bild hinzu, indem Sie es ziehen und ablegen oder auf den Upload-Bereich klicken",
+        "Klicken Sie auf \"Speichern\", um das Auto zu Ihrer Sammlung hinzuzufügen"
+      ]
+    },
+    "manageCars": {
+      "title": "Vorhandene Autos verwalten",
+      "view": {
+        "title": "Autos anzeigen",
+        "description": "Alle Ihre Autos werden in einem Raster mit ihren Bildern, Namen und Farben angezeigt."
+      },
+      "edit": {
+        "title": "Auto bearbeiten",
+        "description": "Klicken Sie auf das Bearbeiten-Symbol (Stift), um die Informationen eines Autos zu ändern."
+      },
+      "delete": {
+        "title": "Auto löschen",
+        "description": "Klicken Sie auf das Löschen-Symbol (Papierkorb) und bestätigen Sie, um ein Auto dauerhaft zu entfernen."
+      }
+    },
+    "uploadImages": {
+      "title": "Autobilder hochladen",
+      "formats": {
+        "title": "Unterstützte Formate",
+        "description": "JPG, PNG, GIF - Maximale Größe: 5MB"
+      },
+      "methods": {
+        "title": "Upload-Methoden",
+        "dragDrop": "Ziehen & Ablegen: Ziehen Sie ein Bild direkt in den Upload-Bereich",
+        "click": "Klicken: Klicken Sie auf den Bereich, um den Dateibrowser zu öffnen"
+      },
+      "tips": {
+        "title": "Tipps für bessere Bilder",
+        "description": "Verwenden Sie hochwertige Bilder mit guter Beleuchtung für bessere Darstellung."
+      }
+    },
+    "searchFilter": {
+      "title": "Suche und Filter",
+      "search": {
+        "title": "Suchleiste",
+        "description": "Geben Sie einen Begriff ein, um Ihre Autos nach Namen zu durchsuchen."
+      },
+      "filter": {
+        "title": "Nach Farbe filtern",
+        "description": "Verwenden Sie das Dropdown-Menü, um nur Autos einer bestimmten Farbe anzuzeigen."
+      },
+      "combine": {
+        "title": "Suche und Filter kombinieren",
+        "description": "Sie können Suche und Filter zusammen verwenden, um Ihre Ergebnisse zu verfeinern."
+      }
+    },
+    "troubleshooting": {
+      "title": "Fehlerbehebung",
+      "imageUpload": {
+        "title": "Probleme beim Bild-Upload",
+        "solutions": [
+          "Überprüfen Sie, dass Ihre Datei unter 5MB ist",
+          "Stellen Sie sicher, dass Sie ein unterstütztes Format verwenden (JPG, PNG, GIF)",
+          "Überprüfen Sie Ihre Internetverbindung",
+          "Aktualisieren Sie die Seite und versuchen Sie es erneut"
+        ]
+      },
+      "loading": {
+        "title": "Seite lädt nicht",
+        "solutions": [
+          "Überprüfen Sie Ihre Internetverbindung",
+          "Aktualisieren Sie die Seite (Strg+R oder Cmd+R)",
+          "Leeren Sie Ihren Browser-Cache",
+          "Versuchen Sie es mit einem anderen Browser"
+        ]
+      },
+      "general": {
+        "title": "Andere Probleme",
+        "description": "Wenn Sie andere Probleme haben, versuchen Sie die Seite zu aktualisieren oder Ihren Browser neu zu starten."
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© 2025 CarManager Pro. Alle Rechte vorbehalten."
+  },
+  "languageSelector": {
+    "selectLanguage": "Sprache auswählen"
+  }
+}

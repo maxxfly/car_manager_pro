@@ -1,0 +1,173 @@
+{
+  "appName": "CarManager",
+  "appSubtitle": "PRO",
+  "tagline": "Gestion de votre parc automobile",
+  "navigation": {
+    "myCars": "Mes voitures",
+    "statistics": "Statistiques",
+    "help": "Aide",
+    "home": "Accueil"
+  },
+  "breadcrumb": {
+    "home": "Accueil",
+    "vehicles": "Mes véhicules",
+    "help": "Aide"
+  },
+  "cars": {
+    "title": "Mes véhicules",
+    "addCar": "Ajouter une voiture",
+    "noCars": "Aucune voiture trouvée",
+    "noCarsMessage": "Commencez par ajouter votre première voiture à votre collection.",
+    "searchPlaceholder": "Rechercher une voiture...",
+    "filterByColor": "Filtrer par couleur",
+    "allColors": "Toutes les couleurs",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette voiture ?",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "name": "Nom",
+    "color": "Couleur",
+    "image": "Image",
+    "save": "Enregistrer",
+    "close": "Fermer",
+    "uploading": "Téléchargement...",
+    "uploadImage": "Télécharger une image",
+    "dragDropImage": "Glissez et déposez une image ici, ou cliquez pour sélectionner",
+    "supportedFormats": "Formats supportés: JPG, PNG, GIF (max 5MB)",
+    "noImage": "Aucune image",
+    "loading": "Chargement...",
+    "error": "Erreur lors du chargement des voitures",
+    "editCar": "Modifier la voiture",
+    "addNewCar": "Ajouter une nouvelle voiture"
+  },
+  "colors": {
+    "red": "Rouge",
+    "blue": "Bleu",
+    "green": "Vert",
+    "black": "Noir",
+    "white": "Blanc",
+    "silver": "Argent",
+    "gray": "Gris",
+    "yellow": "Jaune",
+    "orange": "Orange",
+    "purple": "Violet",
+    "brown": "Marron",
+    "pink": "Rose"
+  },
+  "help": {
+    "title": "Centre d'aide - CarManager Pro",
+    "subtitle": "Trouvez rapidement les réponses à vos questions",
+    "sections": {
+      "gettingStarted": "Pour commencer",
+      "addCar": "Ajouter une voiture",
+      "manageCars": "Gérer vos voitures",
+      "uploadImages": "Télécharger des images",
+      "searchFilter": "Recherche et filtres",
+      "troubleshooting": "Dépannage"
+    },
+    "gettingStarted": {
+      "title": "Pour commencer avec CarManager Pro",
+      "description": "Suivez ces étapes simples pour configurer votre garage virtuel.",
+      "step1": {
+        "title": "Étape 1: Ajoutez votre première voiture",
+        "description": "Cliquez sur le bouton \"Ajouter une voiture\" pour commencer."
+      },
+      "step2": {
+        "title": "Étape 2: Remplissez les informations",
+        "description": "Saisissez le nom, la couleur et ajoutez une photo de votre véhicule."
+      },
+      "step3": {
+        "title": "Étape 3: Gérez votre collection",
+        "description": "Utilisez les outils de recherche et de filtrage pour organiser vos véhicules."
+      }
+    },
+    "addCar": {
+      "title": "Comment ajouter une nouvelle voiture",
+      "instructions": [
+        "Cliquez sur le bouton bleu \"Ajouter une voiture\" en haut de la page",
+        "Remplissez le nom de la voiture (obligatoire)",
+        "Sélectionnez une couleur dans la liste déroulante",
+        "Ajoutez une image en glissant-déposant ou en cliquant sur la zone de téléchargement",
+        "Cliquez sur \"Enregistrer\" pour ajouter la voiture à votre collection"
+      ]
+    },
+    "manageCars": {
+      "title": "Gérer vos voitures existantes",
+      "view": {
+        "title": "Voir vos voitures",
+        "description": "Toutes vos voitures sont affichées dans une grille avec leurs images, noms et couleurs."
+      },
+      "edit": {
+        "title": "Modifier une voiture",
+        "description": "Cliquez sur l'icône de modification (crayon) pour modifier les informations d'une voiture."
+      },
+      "delete": {
+        "title": "Supprimer une voiture",
+        "description": "Cliquez sur l'icône de suppression (poubelle) et confirmez pour supprimer définitivement une voiture."
+      }
+    },
+    "uploadImages": {
+      "title": "Télécharger des images de voitures",
+      "formats": {
+        "title": "Formats supportés",
+        "description": "JPG, PNG, GIF - Taille maximale: 5MB"
+      },
+      "methods": {
+        "title": "Méthodes de téléchargement",
+        "dragDrop": "Glisser-déposer: Glissez une image directement dans la zone de téléchargement",
+        "click": "Cliquer: Cliquez sur la zone pour ouvrir l'explorateur de fichiers"
+      },
+      "tips": {
+        "title": "Conseils pour de meilleures images",
+        "description": "Utilisez des images de haute qualité avec un bon éclairage pour un meilleur rendu."
+      }
+    },
+    "searchFilter": {
+      "title": "Recherche et filtres",
+      "search": {
+        "title": "Barre de recherche",
+        "description": "Tapez n'importe quel terme pour rechercher parmi vos voitures par nom."
+      },
+      "filter": {
+        "title": "Filtre par couleur",
+        "description": "Utilisez le menu déroulant pour afficher seulement les voitures d'une couleur spécifique."
+      },
+      "combine": {
+        "title": "Combiner recherche et filtres",
+        "description": "Vous pouvez utiliser la recherche et les filtres en même temps pour affiner vos résultats."
+      }
+    },
+    "troubleshooting": {
+      "title": "Résolution de problèmes",
+      "imageUpload": {
+        "title": "Problèmes de téléchargement d'images",
+        "solutions": [
+          "Vérifiez que votre fichier fait moins de 5MB",
+          "Assurez-vous d'utiliser un format supporté (JPG, PNG, GIF)",
+          "Vérifiez votre connexion internet",
+          "Rafraîchissez la page et réessayez"
+        ]
+      },
+      "loading": {
+        "title": "La page ne se charge pas",
+        "solutions": [
+          "Vérifiez votre connexion internet",
+          "Actualisez la page (Ctrl+R ou Cmd+R)",
+          "Videz le cache de votre navigateur",
+          "Essayez avec un autre navigateur"
+        ]
+      },
+      "general": {
+        "title": "Autres problèmes",
+        "description": "Si vous rencontrez d'autres problèmes, essayez d'actualiser la page ou de redémarrer votre navigateur."
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© 2025 CarManager Pro. Tous droits réservés."
+  },
+  "languageSelector": {
+    "selectLanguage": "Choisir la langue"
+  }
+}

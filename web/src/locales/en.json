@@ -1,0 +1,173 @@
+{
+  "appName": "CarManager",
+  "appSubtitle": "PRO",
+  "tagline": "Manage your vehicle fleet",
+  "navigation": {
+    "myCars": "My Cars",
+    "statistics": "Statistics",
+    "help": "Help",
+    "home": "Home"
+  },
+  "breadcrumb": {
+    "home": "Home",
+    "vehicles": "My Vehicles",
+    "help": "Help"
+  },
+  "cars": {
+    "title": "My Vehicles",
+    "addCar": "Add Car",
+    "noCars": "No cars found",
+    "noCarsMessage": "Start by adding your first car to your collection.",
+    "searchPlaceholder": "Search for a car...",
+    "filterByColor": "Filter by color",
+    "allColors": "All colors",
+    "edit": "Edit",
+    "delete": "Delete",
+    "deleteConfirm": "Are you sure you want to delete this car?",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "name": "Name",
+    "color": "Color",
+    "image": "Image",
+    "save": "Save",
+    "close": "Close",
+    "uploading": "Uploading...",
+    "uploadImage": "Upload Image",
+    "dragDropImage": "Drag and drop an image here, or click to select",
+    "supportedFormats": "Supported formats: JPG, PNG, GIF (max 5MB)",
+    "noImage": "No image",
+    "loading": "Loading...",
+    "error": "Error loading cars",
+    "editCar": "Edit Car",
+    "addNewCar": "Add New Car"
+  },
+  "colors": {
+    "red": "Red",
+    "blue": "Blue",
+    "green": "Green",
+    "black": "Black",
+    "white": "White",
+    "silver": "Silver",
+    "gray": "Gray",
+    "yellow": "Yellow",
+    "orange": "Orange",
+    "purple": "Purple",
+    "brown": "Brown",
+    "pink": "Pink"
+  },
+  "help": {
+    "title": "Help Center - CarManager Pro",
+    "subtitle": "Find answers to your questions quickly",
+    "sections": {
+      "gettingStarted": "Getting Started",
+      "addCar": "Add a Car",
+      "manageCars": "Manage Your Cars",
+      "uploadImages": "Upload Images",
+      "searchFilter": "Search and Filters",
+      "troubleshooting": "Troubleshooting"
+    },
+    "gettingStarted": {
+      "title": "Getting Started with CarManager Pro",
+      "description": "Follow these simple steps to set up your virtual garage.",
+      "step1": {
+        "title": "Step 1: Add your first car",
+        "description": "Click the \"Add Car\" button to get started."
+      },
+      "step2": {
+        "title": "Step 2: Fill in the information",
+        "description": "Enter the name, color, and add a photo of your vehicle."
+      },
+      "step3": {
+        "title": "Step 3: Manage your collection",
+        "description": "Use search and filter tools to organize your vehicles."
+      }
+    },
+    "addCar": {
+      "title": "How to add a new car",
+      "instructions": [
+        "Click the blue \"Add Car\" button at the top of the page",
+        "Fill in the car name (required)",
+        "Select a color from the dropdown list",
+        "Add an image by dragging and dropping or clicking the upload area",
+        "Click \"Save\" to add the car to your collection"
+      ]
+    },
+    "manageCars": {
+      "title": "Manage your existing cars",
+      "view": {
+        "title": "View your cars",
+        "description": "All your cars are displayed in a grid with their images, names, and colors."
+      },
+      "edit": {
+        "title": "Edit a car",
+        "description": "Click the edit icon (pencil) to modify a car's information."
+      },
+      "delete": {
+        "title": "Delete a car",
+        "description": "Click the delete icon (trash) and confirm to permanently remove a car."
+      }
+    },
+    "uploadImages": {
+      "title": "Upload car images",
+      "formats": {
+        "title": "Supported formats",
+        "description": "JPG, PNG, GIF - Maximum size: 5MB"
+      },
+      "methods": {
+        "title": "Upload methods",
+        "dragDrop": "Drag & Drop: Drag an image directly into the upload area",
+        "click": "Click: Click the area to open the file browser"
+      },
+      "tips": {
+        "title": "Tips for better images",
+        "description": "Use high-quality images with good lighting for better rendering."
+      }
+    },
+    "searchFilter": {
+      "title": "Search and filters",
+      "search": {
+        "title": "Search bar",
+        "description": "Type any term to search through your cars by name."
+      },
+      "filter": {
+        "title": "Filter by color",
+        "description": "Use the dropdown menu to show only cars of a specific color."
+      },
+      "combine": {
+        "title": "Combine search and filters",
+        "description": "You can use search and filters together to refine your results."
+      }
+    },
+    "troubleshooting": {
+      "title": "Troubleshooting",
+      "imageUpload": {
+        "title": "Image upload issues",
+        "solutions": [
+          "Check that your file is under 5MB",
+          "Make sure you're using a supported format (JPG, PNG, GIF)",
+          "Check your internet connection",
+          "Refresh the page and try again"
+        ]
+      },
+      "loading": {
+        "title": "Page won't load",
+        "solutions": [
+          "Check your internet connection",
+          "Refresh the page (Ctrl+R or Cmd+R)",
+          "Clear your browser cache",
+          "Try with another browser"
+        ]
+      },
+      "general": {
+        "title": "Other issues",
+        "description": "If you encounter other problems, try refreshing the page or restarting your browser."
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© 2025 CarManager Pro. All rights reserved."
+  },
+  "languageSelector": {
+    "selectLanguage": "Select Language"
+  }
+}
